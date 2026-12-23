@@ -1,0 +1,14 @@
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.exe
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.deps.json
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.runtimeconfig.json
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.dll
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.pdb
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.dll
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\obj\Debug\net9.0\refint\ConsoleApp1.dll
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.pdb
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\Wiktor\Desktop\repos\INF.04\INF.04-01-21.06-SG - Aplikacja mobilna Rejestruj konto\konsola\ConsoleApp1\obj\Debug\net9.0\ref\ConsoleApp1.dll
