@@ -1,0 +1,53 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Dodaj pracownika" Height="450" Width="800" Background="LightSteelBlue">
+    <StackPanel Orientation="Vertical">
+        <StackPanel Orientation="Horizontal" 
+            HorizontalAlignment="Center" VerticalAlignment="Center">
+            <GroupBox Padding="10" Header="Dane pracownika" Width="350" Height="320" 
+              VerticalAlignment="Center" HorizontalAlignment="Center" Margin="10">
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="5">
+                        <Label Width="100">Imię</Label>
+                        <TextBox Width="200" x:Name="NameInput"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="5">
+                        <Label Width="100">Nazwisko</Label>
+                        <TextBox Width="200" x:Name="SurnameInput"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="5">
+                        <Label Width="100">Stanowisko</Label>
+                        <ComboBox x:Name="PositionInput" Width="200">
+                            <ComboBoxItem>Kierownik</ComboBoxItem>
+                            <ComboBoxItem>Tester</ComboBoxItem>
+                            <ComboBoxItem>Młodszy programista</ComboBoxItem>
+                            <ComboBoxItem>Starszy programista</ComboBoxItem>
+                        </ComboBox>
+                    </StackPanel>
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Padding="10" Header="Generowanie hasła" Width="350" Height="320" 
+              VerticalAlignment="Center" HorizontalAlignment="Center" Margin="10">
+                <StackPanel Margin="10">
+                    <StackPanel Orientation="Horizontal">
+                        <Label Width="100">Ile znaków?</Label>
+                        <TextBox x:Name="LengthInput" Width="200" ></TextBox>
+                    </StackPanel>
+                    <StackPanel>
+                        <CheckBox x:Name="IfLetters" Margin="10" IsChecked="True">Małe i wielkie litery</CheckBox>
+                        <CheckBox x:Name="IfDigits" Margin="10" >Cyfry</CheckBox>
+                        <CheckBox x:Name="IfSymbols" Margin="10" >Znaki specjalne</CheckBox>
+                    </StackPanel>
+                    <Button Click="GeneratePassword" Width="100" Background="SteelBlue" Foreground="white">Generuj hasło</Button>
+                </StackPanel>
+            </GroupBox>
+        </StackPanel>
+        <Button Click="AddWorker" Height="30" Width="200" Background="SteelBlue" Foreground="White">Zatwierdź</Button>
+    </StackPanel>
+</Window>
+
